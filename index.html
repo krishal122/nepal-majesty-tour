@@ -1,0 +1,728 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Busan with Nepal Majesty Tour. Explore coastal landmarks, Eulsukdo Park, temples and a one-day travel plan.">
+  <meta name="theme-color" content="#102d27">
+
+  <title>Nepal Majesty Tour | Discover Busan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="logo" href="#home">
+        NEPAL MAJESTY
+        <span>TOUR</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        type="button" aria-label="Open navigation"
+        aria-expanded="false">
+        ☰
+      </button>
+
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#planner">One-day plan</a>
+        <a href="#travel-cost">Travel cost</a>
+        <a href="#contact">Contact</a>
+        <a href="#assistant">Travel assistant</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <img class="hero-photo"
+        src="photos/hero-busan.jpg.png"
+        alt="Beautiful coastal scenery in Busan, South Korea">
+
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+
+        <span class="eyebrow">
+          YOUR BUSAN DISCOVERY GUIDE
+        </span>
+
+        <h1>
+          Find your own<br>
+          <em>beautiful Busan.</em>
+        </h1>
+
+        <p>
+          Coastal escapes, peaceful nature, mountain temples
+          and beautiful viewpoints — discover Busan one
+          destination at a time.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-gold" href="#destinations">
+            Explore places <span>↗</span>
+          </a>
+
+          <a class="text-button" href="#planner">
+            View one-day itinerary ↓
+          </a>
+
+        </div>
+      </div>
+
+      <div class="hero-caption">
+        <span>BUSAN · SOUTH KOREA</span>
+        <span>NEPAL MAJESTY TOUR</span>
+      </div>
+
+      <div class="hero-index">
+        01 <i></i> 05
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="intro section-pad" id="about">
+
+      <div class="container intro-grid">
+
+        <div>
+          <span class="eyebrow dark">
+            WELCOME TO NEPAL MAJESTY TOUR
+          </span>
+
+          <h2>
+            Travel is about<br>
+            <em>the moments.</em>
+          </h2>
+        </div>
+
+        <div class="intro-copy">
+
+          <p>
+            Discover a different side of Busan through five
+            selected destinations. From coastal scenery and
+            Eulsukdo Park to mountain temples and harbour
+            viewpoints, this guide brings together places
+            worth exploring.
+          </p>
+
+          <a class="under-link" href="#destinations">
+            Start exploring <span>↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="container stat-strip">
+
+        <div>
+          <strong>05</strong>
+          <span>Featured places</span>
+        </div>
+
+        <div>
+          <strong>01</strong>
+          <span>Suggested day trip</span>
+        </div>
+
+        <div>
+          <strong>BUSAN</strong>
+          <span>South Korea</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- DESTINATIONS SECTION -->
+    <section class="destinations section-pad" id="destinations">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow dark">
+              PICK YOUR NEXT STOP
+            </span>
+
+            <h2>Explore destinations</h2>
+          </div>
+
+          <p>
+            Choose a category, discover each place and open
+            its details for highlights and visitor tips.
+          </p>
+
+        </div>
+
+        <div class="filter-buttons"
+          id="destinationFilters"
+          aria-label="Filter destinations">
+
+          <button class="filter-btn active" type="button"
+            data-filter="all" aria-pressed="true">
+            All places
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="coast" aria-pressed="false">
+            Coast &amp; nature
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="temple" aria-pressed="false">
+            Temples
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="view" aria-pressed="false">
+            Scenic views
+          </button>
+
+        </div>
+
+        <div class="destination-grid" id="destinationGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section section-pad" id="gallery">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow dark">
+              YOUR PHOTOS OF BUSAN
+            </span>
+
+            <h2>Busan through the lens</h2>
+          </div>
+
+          <p>
+            Explore the five destinations using the photos
+            supplied for this website. Select a photo to
+            view it larger.
+          </p>
+
+        </div>
+
+        <div class="filter-buttons gallery-filters"
+          id="galleryFilters"
+          aria-label="Filter gallery photos">
+
+          <button class="filter-btn active" type="button"
+            data-filter="all" aria-pressed="true">
+            All photos (10)
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="coast" aria-pressed="false">
+            Coast
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="nature" aria-pressed="false">
+            Nature
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="temple" aria-pressed="false">
+            Temples
+          </button>
+
+          <button class="filter-btn" type="button"
+            data-filter="view" aria-pressed="false">
+            Views
+          </button>
+
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ONE-DAY PLANNER -->
+    <section class="planner section-pad" id="planner">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow">
+              FROM MORNING TO EVENING
+            </span>
+
+            <h2>One-day Busan itinerary</h2>
+          </div>
+
+          <p>
+            A suggested full-day plan covering all five
+            featured places. A car or taxi is recommended
+            because the stops are spread across Busan.
+          </p>
+
+        </div>
+
+        <div class="plan-summary">
+
+          <div>
+
+            <span class="summary-icon">✦</span>
+
+            <div>
+              <strong>One memorable day</strong>
+
+              <p>
+                Explore the east coast in the morning,
+                enjoy lunch, then continue for Eulsukdo Park,
+                mountain scenery and a harbour view.
+              </p>
+            </div>
+
+          </div>
+
+          <span class="plan-tag">
+            09:00 — 19:00
+          </span>
+
+        </div>
+
+        <div class="timeline" id="dayPlan"></div>
+
+        <p class="planner-note">
+          <strong>Planning note:</strong>
+          These are suggested visit times, not live traffic
+          estimates. The route is ambitious. Check Naver Map
+          or KakaoMap, local access and opening hours before
+          travelling, and adjust the stops if needed.
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section-pad" id="contact">
+
+      <div class="container contact-layout">
+
+        <div class="contact-intro">
+
+          <span class="eyebrow">
+            MEET THE PROJECT TEAM
+          </span>
+
+          <h2>
+            Three students.<br>
+            <em>One travel guide.</em>
+          </h2>
+
+          <p>
+            Contact the students behind Nepal Majesty Tour
+            for questions about this Busan tourism project.
+          </p>
+
+        </div>
+
+
+        <div class="contact-list">
+
+          <article class="contact-card">
+
+            <span>STUDENT 01</span>
+
+            <h3>Krishal Adhikari</h3>
+
+            <a href="mailto:krishaladk@gmail.com">
+              krishaladk@gmail.com
+            </a>
+
+            <small>Phone: 010-5143-8706</small>
+
+          </article>
+
+
+          <article class="contact-card">
+
+            <span>STUDENT 02</span>
+
+            <h3>Prashant Dahal</h3>
+
+            <a href="mailto:dahalprashant3555@gmail.com">
+              dahalprashant3555@gmail.com
+            </a>
+
+            <small>Phone: 010-5144-0054</small>
+
+          </article>
+
+
+          <article class="contact-card">
+
+            <span>STUDENT 03</span>
+
+            <h3>Gautam Puja</h3>
+
+            <a href="mailto:pujagautam804@gmail.com">
+              pujagautam804@gmail.com
+            </a>
+
+            <small>Phone: 010-5432-1200</small>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHATBOT SECTION -->
+    <section class="assistant-section section-pad" id="assistant">
+
+      <div class="container assistant-layout">
+
+        <div class="assistant-intro">
+
+          <span class="eyebrow dark">
+            NEPAL MAJESTY TRAVEL ASSISTANT
+          </span>
+
+          <h2>
+            Your Busan guide,<br>
+            <em>just one question away.</em>
+          </h2>
+
+          <p>
+            Ask about destinations, photo spots, transport,
+            lunch, temple etiquette, weather tips and the
+            one-day route.
+          </p>
+
+          <div class="assistant-perks">
+            <span>✦ Destination information</span>
+            <span>✦ Travel tips</span>
+            <span>✦ Itinerary help</span>
+          </div>
+
+        </div>
+
+
+        <div class="chat-box">
+
+          <div class="chat-head">
+
+            <div class="bot-avatar">N</div>
+
+            <div>
+              <strong>Majesty Travel Guide</strong>
+
+              <small>
+                <i></i> Ready to help with Busan
+              </small>
+            </div>
+
+            <span class="chat-menu">•••</span>
+
+          </div>
+
+
+          <div class="chat-messages"
+            id="chatMessages"
+            role="log"
+            aria-live="polite">
+
+            <div class="message bot-message">
+              Hi there! 👋 Welcome to Busan.
+              What would you like to know?
+              Tap a suggested question or type your own.
+            </div>
+
+          </div>
+
+
+          <div class="quick-title">
+            POPULAR QUESTIONS
+          </div>
+
+
+          <div class="quick-questions" id="quickQuestions">
+
+            <button type="button"
+              data-question="What are the five destinations?">
+              Show destinations
+            </button>
+
+            <button type="button"
+              data-question="Which place is best for photos?">
+              Best photo spots
+            </button>
+
+            <button type="button"
+              data-question="Can I visit all five in one day?">
+              One-day route
+            </button>
+
+            <button type="button"
+              data-question="Where can I enjoy nature?">
+              Nature places
+            </button>
+
+            <button type="button"
+              data-question="Which temples are included?">
+              Temple information
+            </button>
+
+            <button type="button"
+              data-question="Where can I have lunch?">
+              Lunch break
+            </button>
+
+            <button type="button"
+              data-question="How should I travel around Busan?">
+              Getting around
+            </button>
+
+            <button type="button"
+              data-question="What should I bring?">
+              What to bring
+            </button>
+
+          </div>
+
+
+          <form class="chat-form" id="chatForm">
+
+            <label class="visually-hidden" for="chatInput">
+              Type your question
+            </label>
+
+            <input
+              id="chatInput"
+              type="text"
+              placeholder="Ask me anything about Busan..."
+              autocomplete="off"
+              required>
+
+            <button type="submit" aria-label="Send message">
+              ➤
+            </button>
+
+          </form>
+
+
+          <p class="chat-disclaimer">
+            Answers are based on this website's travel guide.
+            Check live routes and opening details before travelling.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container footer-inner">
+
+      <a class="logo" href="#home">
+        NEPAL MAJESTY
+        <span>TOUR</span>
+      </a>
+
+      <p>Discover more. Explore Busan.</p>
+
+      <small>© 2026 Nepal Majesty Tour</small>
+
+    </div>
+
+  </footer>
+
+
+  <!-- DESTINATION DETAILS MODAL -->
+  <div class="destination-modal"
+    id="destinationModal"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="modalTitle">
+
+    <div class="modal-panel">
+
+      <button class="modal-close" id="modalClose"
+        type="button" aria-label="Close details">
+        ×
+      </button>
+
+      <img id="modalImage" src="" alt="">
+
+      <div class="modal-content">
+
+        <span class="card-tag" id="modalCategory"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p class="modal-korean" id="modalKorean"></p>
+
+        <p id="modalDescription"></p>
+
+        <p>
+          <strong>Highlight:</strong>
+          <span id="modalHighlight"></span>
+        </p>
+
+        <p>
+          <strong>Visitor tip:</strong>
+          <span id="modalTip"></span>
+        </p>
+
+        <p>
+          <strong>Access:</strong>
+          <span id="modalHours"></span>
+        </p>
+
+        <p>
+          <strong>Location:</strong>
+          <span id="modalLocation"></span>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- IMAGE LIGHTBOX -->
+  <div class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true">
+
+    <button id="lightboxClose"
+      type="button" aria-label="Close image">
+      ×
+    </button>
+
+    <img id="lightboxImage"
+      src=""
+      alt="Expanded Busan destination">
+
+  </div>
+
+
+  <!-- TRAVEL COST CALCULATOR JAVASCRIPT -->
+  <script>
+    (() => {
+
+      const peopleInput = document.getElementById("travelPeople");
+      const transportInput = document.getElementById("travelTransport");
+
+      const totalOutput = document.getElementById("travelTotal");
+      const perPersonOutput = document.getElementById("travelPerPerson");
+      const noteOutput = document.getElementById("travelEstimateNote");
+
+      if (!peopleInput || !transportInput ||
+          !totalOutput || !perPersonOutput || !noteOutput) {
+        return;
+      }
+
+      const won = amount =>
+        "₩" + Math.round(amount).toLocaleString("en-US");
+
+      function updateTravelEstimate() {
+
+        const people = Math.min(
+          50,
+          Math.max(1, Number(peopleInput.value) || 1)
+        );
+
+        peopleInput.value = people;
+
+        let groupTotal;
+        let perPerson;
+
+        if (transportInput.value === "taxi") {
+
+          // Approximate taxi vehicle cost plus per-person expenses.
+          groupTotal = 300000 + (35000 * people);
+          perPerson = groupTotal / people;
+
+          noteOutput.textContent =
+            "Estimate uses about ₩300,000 for the vehicle plus ₩35,000 per person for meals and extras. Actual vehicle cost depends on distance, traffic, tolls and waiting time.";
+
+        } else {
+
+          // Approximate public transport, meals and activities.
+          perPerson = 60000;
+          groupTotal = perPerson * people;
+
+          noteOutput.textContent =
+            "Estimate uses about ₩25,000 per person for public transport and ₩35,000 for meals, snacks and activities.";
+
+        }
+
+        totalOutput.textContent = won(groupTotal);
+        perPersonOutput.textContent = won(perPerson);
+
+      }
+
+      peopleInput.addEventListener("input", updateTravelEstimate);
+      transportInput.addEventListener("change", updateTravelEstimate);
+
+      updateTravelEstimate();
+
+    })();
+  </script>
+
+</body>
+</html>

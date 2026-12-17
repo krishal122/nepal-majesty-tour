@@ -1,0 +1,1490 @@
+
+/* ==========================================
+   NEPAL MAJESTY TOUR - COMPLETE WEBSITE CSS
+========================================== */
+
+:root {
+  --forest: #102d27;
+  --forest2: #183d35;
+  --sage: #dfe9df;
+  --cream: #f7f6f0;
+  --gold: #d5b477;
+  --ink: #20342f;
+  --muted: #71817a;
+  --line: #e1e7df;
+  --white: #fff;
+  --shadow: 0 18px 50px rgba(18,45,39,.10);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+.container {
+  width: min(1160px, calc(100% - 44px));
+  margin-inline: auto;
+}
+
+.section-pad {
+  padding: 94px 0;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16,45,39,.97);
+  backdrop-filter: blur(14px);
+  color: #fff;
+}
+
+.nav-wrap {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: .16em;
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+.logo span {
+  display: block;
+  color: var(--gold);
+  font-size: 9px;
+  letter-spacing: .34em;
+  margin-top: 4px;
+}
+
+#mainNav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+#mainNav a {
+  font-size: 12px;
+  color: #e3ebe5;
+  transition: color .2s;
+}
+
+#mainNav a:hover {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid #698078;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+  position: relative;
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--forest);
+  color: white;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7,27,23,.88),
+    rgba(7,27,23,.48) 52%,
+    rgba(7,27,23,.08)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 80px;
+  padding-bottom: 100px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .23em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.eyebrow.dark {
+  color: #557a69;
+}
+
+.hero h1,
+.intro h2,
+.section-heading h2,
+.assistant-intro h2,
+.contact-intro h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+}
+
+.hero h1 {
+  font-size: clamp(52px, 7vw, 88px);
+  margin: 0 0 22px;
+}
+
+.hero h1 em,
+.intro h2 em,
+.assistant-intro h2 em,
+.contact-intro h2 em {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.hero-content > p:not(.eyebrow) {
+  max-width: 580px;
+  color: #e3ebe5;
+  font-size: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  background: var(--gold);
+  color: var(--forest);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  transition: transform .2s, background .2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  background: #e6c991;
+}
+
+.text-button {
+  font-size: 12px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,.55);
+  padding-bottom: 4px;
+}
+
+.hero-caption {
+  position: absolute;
+  bottom: 25px;
+  left: max(22px, calc((100% - 1160px)/2));
+  right: max(22px, calc((100% - 1160px)/2));
+  display: flex;
+  justify-content: space-between;
+  color: #e7eee8;
+  font-size: 9px;
+  letter-spacing: .2em;
+}
+
+.hero-index {
+  position: absolute;
+  right: max(22px, calc((100% - 1160px)/2));
+  top: 50%;
+  writing-mode: vertical-rl;
+  font-size: 10px;
+  letter-spacing: .2em;
+  color: #fff;
+}
+
+.hero-index i {
+  display: inline-block;
+  height: 48px;
+  border-left: 1px solid var(--gold);
+  margin: 10px auto;
+}
+
+/* ==========================================
+   INTRO
+========================================== */
+
+.intro {
+  background: var(--cream);
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: end;
+}
+
+.intro h2,
+.assistant-intro h2,
+.contact-intro h2 {
+  font-size: clamp(38px, 5vw, 58px);
+  margin: 5px 0 0;
+}
+
+.intro h2 em {
+  color: #6d8a78;
+}
+
+.intro-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.under-link {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-weight: 700;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 6px;
+}
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 64px;
+  background: #e5eee6;
+  border: 1px solid #cbd9ce;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.stat-strip div {
+  padding: 28px;
+  background: #e5eee6;
+  border-right: 1px solid #cbd9ce;
+  transition: background .25s ease;
+}
+
+.stat-strip div:hover {
+  background: #d4e3d7;
+}
+
+.stat-strip div:last-child {
+  border-right: none;
+}
+
+.stat-strip strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #183d35;
+  margin-bottom: 5px;
+}
+
+.stat-strip span {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  color: #526f60;
+}
+
+/* ==========================================
+   DESTINATIONS
+========================================== */
+
+.destinations {
+  background: #fff;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-size: clamp(36px, 4vw, 48px);
+  margin: 0;
+}
+
+.section-heading > p {
+  max-width: 420px;
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 24px;
+}
+
+.filter-btn {
+  border: 1px solid #d4ded5;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.destination-card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.destination-photo {
+  height: 230px;
+  overflow: hidden;
+  background: #dce7df;
+}
+
+.destination-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.destination-card:hover .destination-photo img {
+  transform: scale(1.045);
+}
+
+.destination-info {
+  padding: 21px;
+}
+
+.card-tag {
+  font-size: 9px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: #5b806b;
+  font-weight: 700;
+}
+
+.destination-info h3 {
+  font: 500 23px/1.2 'Playfair Display', Georgia, serif;
+  margin: 9px 0 2px;
+}
+
+.korean {
+  font-size: 11px;
+  color: #9aa79e;
+}
+
+.destination-info p {
+  font-size: 12px;
+  color: var(--muted);
+  min-height: 62px;
+}
+
+.text-link {
+  border: 0;
+  border-bottom: 1px solid var(--gold);
+  background: none;
+  padding: 0 0 5px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--forest);
+  cursor: pointer;
+}
+
+/* ==========================================
+   GALLERY
+========================================== */
+
+.gallery-section {
+  background: #edf1e9;
+}
+
+.gallery-filters {
+  margin-top: 2px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gallery-item {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 230px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #d9e2d9;
+  text-align: left;
+}
+
+.gallery-item:nth-child(3n+1) {
+  height: 280px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 30px 14px 12px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  background: linear-gradient(transparent, rgba(8,28,22,.78));
+}
+
+/* ==========================================
+   ONE-DAY BUSAN ITINERARY
+========================================== */
+
+.planner {
+  background: var(--forest);
+  color: #fff;
+}
+
+.planner .section-heading > p {
+  color: #c5d3ca;
+}
+
+/* Summary banner */
+
+.plan-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 22px 24px;
+  background: var(--forest2);
+  border: 1px solid #45665a;
+  border-left: 3px solid var(--gold);
+  margin-bottom: 20px;
+}
+
+.plan-summary > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.summary-icon {
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.plan-summary strong {
+  font: 500 22px 'Playfair Display', Georgia, serif;
+}
+
+.plan-summary p {
+  color: #c6d3cc;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+.plan-tag {
+  white-space: nowrap;
+  border: 1px solid #71877b;
+  color: var(--gold);
+  padding: 8px 12px;
+  font-size: 10px;
+  letter-spacing: .1em;
+}
+
+/* Two-column itinerary grid */
+
+#planner .timeline,
+#planner #dayPlan {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+/* Each destination card */
+
+#planner .timeline-item,
+#planner .itinerary-card {
+  display: grid !important;
+  grid-template-columns: 42px minmax(125px, 1fr) minmax(125px, 1.2fr) 112px !important;
+  align-items: center !important;
+  gap: 12px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 155px !important;
+  padding: 13px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  background: #103a31 !important;
+  border: 1px solid #45665a !important;
+  border-radius: 4px !important;
+  color: #f7f6f0 !important;
+  overflow: hidden !important;
+  transition: border-color .25s ease, transform .25s ease;
+}
+
+#planner .timeline-item:hover,
+#planner .itinerary-card:hover {
+  border-color: var(--gold) !important;
+  transform: translateY(-2px);
+}
+
+/* Number */
+
+#planner .timeline-number,
+#planner .itinerary-number {
+  grid-column: 1;
+  color: var(--gold) !important;
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 35px !important;
+  line-height: 1 !important;
+  font-weight: 500 !important;
+}
+
+/* Time and travel details */
+
+#planner .timeline-time,
+#planner .itinerary-cost {
+  grid-column: 2;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  color: #fff !important;
+  font-size: 11px !important;
+  line-height: 1.4 !important;
+}
+
+#planner .timeline-time {
+  font-weight: 600 !important;
+}
+
+/* Cost rows */
+
+#planner .cost-line {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  color: #f7f6f0 !important;
+  font-size: 10px !important;
+  line-height: 1.4 !important;
+}
+
+#planner .cost-line span:first-child {
+  color: var(--gold) !important;
+}
+
+#planner .cost-line small {
+  display: block !important;
+  color: #c5d4ce !important;
+  font-size: 9px !important;
+  margin-top: 3px !important;
+}
+
+/* Destination title and description */
+
+#planner .timeline-body,
+#planner .itinerary-info {
+  grid-column: 3;
+  min-width: 0 !important;
+}
+
+#planner .timeline-area,
+#planner .itinerary-area {
+  display: block !important;
+  color: var(--gold) !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 7px !important;
+}
+
+#planner .timeline-body h3,
+#planner .itinerary-info h3 {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  color: #fff !important;
+  margin: 0 0 7px !important;
+}
+
+#planner .timeline-body p,
+#planner .itinerary-info p {
+  color: #c6d3cc !important;
+  font-size: 10px !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+
+/* Small image on right */
+
+#planner .timeline-item img,
+#planner .itinerary-card img {
+  grid-column: 4;
+  display: block !important;
+  width: 112px !important;
+  min-width: 112px !important;
+  max-width: 112px !important;
+  height: 105px !important;
+  min-height: 105px !important;
+  max-height: 105px !important;
+  object-fit: cover !important;
+  border-radius: 3px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Bottom planner note */
+
+.planner-note,
+#planner .itinerary-summary {
+  margin-top: 17px;
+  padding: 14px 18px;
+  background: #0b241e;
+  border: 1px solid #45665a;
+  border-radius: 6px;
+  color: #c6d3cc;
+  font-size: 11px;
+}
+
+.planner-note strong,
+#planner .itinerary-summary strong {
+  color: var(--gold);
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.contact-section {
+  background: #e4ebe2;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.contact-intro h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(45px, 5vw, 68px);
+  line-height: 1.08;
+  font-weight: 500;
+  color: #20342f;
+  letter-spacing: -2px;
+  margin-bottom: 18px;
+}
+
+.contact-intro h2 em {
+  color: #668471;
+  font-style: italic;
+}
+
+.contact-intro p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 360px;
+}
+
+.contact-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.contact-card {
+  position: relative;
+  padding: 27px 28px;
+  background: #fff;
+  border: 1px solid #dce5db;
+  border-radius: 5px;
+  box-shadow: 0 7px 24px rgba(18,45,39,.05);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  border-color: #b6c9b9;
+  box-shadow: 0 16px 35px rgba(18,45,39,.10);
+}
+
+.contact-card > span {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: .2em;
+  color: #668471;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.contact-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(25px, 2.5vw, 32px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #183d35;
+  letter-spacing: -.8px;
+  margin: 5px 0 7px;
+  transition: color .3s ease, transform .3s ease;
+}
+
+.contact-card:hover h3 {
+  color: #a17b3f;
+  transform: translateX(4px);
+}
+
+.contact-card p,
+.contact-card small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin: 5px 0;
+}
+
+.contact-card a {
+  display: inline-block;
+  color: #426f58;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 5px 0;
+  transition: color .2s ease;
+}
+
+.contact-card a:hover {
+  color: #a17b3f;
+  text-decoration: underline;
+}
+
+/* ==========================================
+   CHATBOT
+========================================== */
+
+.assistant-section {
+  background: var(--cream);
+}
+
+.assistant-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.assistant-intro h2 {
+  margin-bottom: 18px;
+}
+
+.assistant-intro h2 em {
+  color: #668471;
+}
+
+.assistant-intro > p {
+  font-size: 13px;
+  color: var(--muted);
+  max-width: 390px;
+}
+
+.assistant-perks {
+  display: grid;
+  gap: 9px;
+  margin-top: 25px;
+  color: #587565;
+  font-size: 11px;
+}
+
+.chat-box {
+  background: #fff;
+  border: 1px solid #dce5dc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.chat-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px 20px;
+  background: var(--forest);
+  color: #fff;
+}
+
+.bot-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--gold);
+  color: var(--forest);
+  font: 600 19px 'Playfair Display', serif;
+}
+
+.chat-head strong,
+.chat-head small {
+  display: block;
+}
+
+.chat-head strong {
+  font-size: 12px;
+}
+
+.chat-head small {
+  font-size: 10px;
+  color: #c4d5cb;
+}
+
+.chat-head small i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #80c99b;
+  margin-right: 5px;
+}
+
+.chat-menu {
+  margin-left: auto;
+  color: #c4d5cb;
+  letter-spacing: 2px;
+}
+
+.chat-messages {
+  min-height: 150px;
+  max-height: 260px;
+  overflow: auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: 88%;
+  padding: 11px 13px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.bot-message {
+  align-self: flex-start;
+  background: #edf2ed;
+  color: var(--ink);
+}
+
+.user-message {
+  align-self: flex-end;
+  background: var(--forest);
+  color: #fff;
+}
+
+.quick-title {
+  padding: 0 18px 9px;
+  color: #8a998f;
+  font-size: 9px;
+  letter-spacing: .15em;
+  font-weight: 700;
+}
+
+.quick-questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 18px 15px;
+}
+
+.quick-questions button {
+  border: 1px solid #dbe4dc;
+  border-radius: 20px;
+  background: #fff;
+  color: #486455;
+  padding: 7px 10px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.quick-questions button:hover {
+  background: #eaf0e9;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.chat-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #dce4dc;
+  border-radius: 4px;
+  padding: 12px;
+  font-size: 11px;
+  outline-color: #7a9c86;
+}
+
+.chat-form button {
+  border: 0;
+  border-radius: 4px;
+  background: var(--forest);
+  color: #fff;
+  padding: 0 17px;
+  cursor: pointer;
+}
+
+.chat-disclaimer {
+  margin: 0;
+  padding: 0 15px 13px;
+  color: #89968e;
+  font-size: 9px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+  background: #0b241e;
+  color: #fff;
+  padding: 28px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-inner p,
+.footer-inner small {
+  color: #b8c8be;
+  font-size: 10px;
+}
+
+/* ==========================================
+   DESTINATION MODAL
+========================================== */
+
+.destination-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(4,20,16,.78);
+  padding: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.destination-modal.active {
+  display: flex;
+}
+
+.modal-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--cream);
+  box-shadow: var(--shadow);
+}
+
+.modal-panel > img {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+}
+
+.modal-content {
+  padding: 35px;
+}
+
+.modal-content h2 {
+  font: 500 32px/1.1 'Playfair Display', Georgia, serif;
+  margin: 10px 0;
+}
+
+.modal-content p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.modal-content p strong {
+  color: var(--ink);
+}
+
+.modal-korean {
+  color: #87968d !important;
+}
+
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--forest);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ==========================================
+   IMAGE LIGHTBOX
+========================================== */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(0,0,0,.92);
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 94%;
+  max-height: 88vh;
+  object-fit: contain;
+}
+
+.lightbox button {
+  position: absolute;
+  top: 15px;
+  right: 24px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 38px;
+  cursor: pointer;
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.modal-open {
+  overflow: hidden;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+  #mainNav {
+    gap: 14px;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #planner .timeline-item,
+  #planner .itinerary-card {
+    grid-template-columns: 35px minmax(105px, 1fr) minmax(105px, 1.1fr) 85px !important;
+    gap: 8px !important;
+  }
+
+  #planner .timeline-item img,
+  #planner .itinerary-card img {
+    width: 85px !important;
+    min-width: 85px !important;
+    max-width: 85px !important;
+    height: 85px !important;
+    min-height: 85px !important;
+    max-height: 85px !important;
+  }
+
+  #planner .timeline-body h3,
+  #planner .itinerary-info h3 {
+    font-size: 15px !important;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 720px) {
+  .container {
+    width: min(100% - 30px, 1160px);
+  }
+
+  .section-pad {
+    padding: 65px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  #mainNav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    padding: 18px 22px;
+    background: var(--forest);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  #mainNav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 590px;
+  }
+
+  .hero h1 {
+    font-size: 53px;
+  }
+
+  .hero-index {
+    display: none;
+  }
+
+  .intro-grid,
+  .contact-layout,
+  .assistant-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .stat-strip {
+    margin-top: 35px;
+  }
+
+  .stat-strip div {
+    padding: 18px 10px;
+  }
+
+  .stat-strip strong {
+    font-size: 24px;
+  }
+
+  .stat-strip span {
+    font-size: 8px;
+    letter-spacing: .08em;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading > p {
+    margin-top: 12px;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-photo {
+    height: 235px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .gallery-item,
+  .gallery-item:nth-child(3n+1) {
+    height: 190px;
+  }
+
+  .plan-summary {
+    display: block;
+  }
+
+  .plan-tag {
+    display: inline-block;
+    margin-top: 15px;
+  }
+
+  #planner .timeline,
+  #planner #dayPlan {
+    grid-template-columns: 1fr !important;
+  }
+
+  #planner .timeline-item,
+  #planner .itinerary-card {
+    grid-template-columns: 32px minmax(0, 1fr) 90px !important;
+    min-height: 145px !important;
+    gap: 9px !important;
+    padding: 11px !important;
+  }
+
+  #planner .timeline-number,
+  #planner .itinerary-number {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 28px !important;
+  }
+
+  #planner .timeline-time,
+  #planner .itinerary-cost {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #planner .timeline-body,
+  #planner .itinerary-info {
+    grid-column: 1 / 3;
+    grid-row: 2;
+  }
+
+  #planner .timeline-item img,
+  #planner .itinerary-card img {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    width: 90px !important;
+    min-width: 90px !important;
+    max-width: 90px !important;
+    height: 110px !important;
+    min-height: 110px !important;
+    max-height: 110px !important;
+  }
+
+  .contact-layout {
+    gap: 15px;
+  }
+
+  .contact-intro h2 {
+    font-size: 46px;
+  }
+
+  .contact-card {
+    padding: 23px 20px;
+  }
+
+  .contact-card h3 {
+    font-size: 27px;
+  }
+
+  .modal-panel {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .modal-panel > img {
+    height: 230px;
+    min-height: 0;
+  }
+
+  .modal-content {
+    padding: 24px;
+  }
+
+  .hero-caption {
+    font-size: 8px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 420px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-item,
+  .gallery-item:nth-child(3n+1) {
+    height: 155px;
+  }
+
+  #planner .timeline-item,
+  #planner .itinerary-card {
+    grid-template-columns: 27px minmax(0, 1fr) 70px !important;
+  }
+
+  #planner .timeline-item img,
+  #planner .itinerary-card img {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    width: 70px !important;
+    min-width: 70px !important;
+    max-width: 70px !important;
+    height: 90px !important;
+    min-height: 90px !important;
+    max-height: 90px !important;
+  }
+
+  #planner .timeline-number,
+  #planner .itinerary-number {
+    font-size: 25px !important;
+  }
+
+  #planner .timeline-body h3,
+  #planner .itinerary-info h3 {
+    font-size: 14px !important;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .hero-caption span:last-child {
+    display: none;
+  }
+
+  .contact-intro h2 {
+    font-size: 40px;
+  }
+
+  .contact-card h3 {
+    font-size: 25px;
+  }
+}
